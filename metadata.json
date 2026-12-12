@@ -1,0 +1,6 @@
+{
+  "name": "MediaVault",
+  "description": "All-format audio and video downloader with ad-blocking browser, accelerated download manager, and built-in Media3 player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
