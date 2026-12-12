@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">MediaVault</string>
+
+    <!-- Navigation -->
+    <string name="nav_browser">Home</string>
+    <string name="nav_queue">Downloads</string>
+    <string name="nav_library">Files</string>
+    <string name="nav_settings">Me</string>
+
+    <!-- Browser -->
+    <string name="browser_url_hint">Search or paste video/audio URL…</string>
+    <string name="browser_home_title">HD Video &amp; Music Downloader</string>
+    <string name="browser_home_subtitle">Search sites or paste any MP4, MKV, WebM, MP3, M4A, WAV link for fast offline saving.</string>
+    <string name="paste_direct_url">Paste Link &amp; Download</string>
+    <string name="detected_media_title">Downloadable Media</string>
+    <string name="no_media_detected">Play or open a video/audio on the page to detect streams, or paste a direct link.</string>
+    <string name="ad_block_active">Ad-Blocker On</string>
+    <string name="ad_block_paused">Ad-Blocker Off</string>
+    <string name="bookmarks_title">Popular Sites</string>
+    <string name="add_bookmark">Add Site</string>
+
+    <!-- Queue -->
+    <string name="queue_title">Download Progress</string>
+    <string name="queue_speed_boost">Fast Engine</string>
+    <string name="queue_empty_title">No Active Downloads</string>
+    <string name="queue_empty_subtitle">Paste a video or audio URL or browse the web to start downloading.</string>
+    <string name="add_url_download">New Link</string>
+
+    <!-- Library -->
+    <string name="library_title">Download Manager</string>
+    <string name="filter_all">All</string>
+    <string name="filter_video">Video</string>
+    <string name="filter_audio">Audio</string>
+    <string name="library_empty_title">Your Vault is Empty</string>
+    <string name="library_empty_subtitle">Downloaded videos and audio tracks appear here for offline playback and sharing.</string>
+    <string name="import_media">Import</string>
+    <string name="search_files_hint">Search downloads…</string>
+
+    <!-- Player -->
+    <string name="player_locked">Controls Locked</string>
+    <string name="player_unlock">Unlock</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_engine_section">Download Engine</string>
+    <string name="settings_fast_mode">3x Accelerated Buffer</string>
+    <string name="settings_fast_mode_desc">Uses high-throughput 256KB stream buffers for faster media transfers</string>
+    <string name="settings_save_gallery">Save to Device Media Library</string>
+    <string name="settings_save_gallery_desc">Automatically export completed videos &amp; audio to Movies / Music folders</string>
+    <string name="settings_wifi_only">Wi-Fi Only Downloads</string>
+    <string name="settings_wifi_only_desc">Pause or prevent large media downloads on metered cellular data</string>
+    <string name="settings_privacy_section">Browser &amp; Ad Blocker</string>
+    <string name="settings_ad_block">Block Ads &amp; Trackers</string>
+    <string name="settings_ad_block_desc">Filters intrusive ad networks and pop-up trackers in the built-in browser</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_dark_theme">Obsidian Dark Mode</string>
+    <string name="settings_dark_theme_desc">High-contrast dark interface tailored for media viewing</string>
+    <string name="settings_storage_section">Storage</string>
+
+    <!-- Actions -->
+    <string name="action_download">Download</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_open_with">Open With</string>
+    <string name="action_play">Play</string>
+    <string name="action_save">Save</string>
+</resources>
